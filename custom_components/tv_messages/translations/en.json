@@ -1,0 +1,53 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "TV Messages",
+        "description": "Tick the TVs that should show messages. Supported: {platforms}.\n\nTVs that are off are skipped, and you're told so.",
+        "data": {
+          "tvs": "TVs"
+        }
+      }
+    },
+    "error": {
+      "pick_a_tv": "Pick at least one TV."
+    },
+    "abort": {
+      "no_tvs": "No supported TVs found. Set up the integration for your TV first (supported: {platforms}), then add TV Messages again.",
+      "single_instance_allowed": "TV Messages is already set up. Use Configure to change the TVs."
+    },
+    "create_entry": {
+      "default": "Done. Add the **TV Messages** card to a dashboard to send messages.\n\nPhone webhook URL (works on your home Wi-Fi only, keep it private):\n\n`{webhook_url}`\n\nYou can see it again under Configure."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "TV Messages",
+        "description": "Supported: {platforms}.\n\nPhone webhook URL (home Wi-Fi only, keep it private):\n\n`{webhook_url}`\n\nPhones POST JSON with a `message` field, and optionally a `tv` field (a TV's name) to send to one TV only.",
+        "data": {
+          "tvs": "TVs"
+        }
+      }
+    },
+    "error": {
+      "pick_a_tv": "Pick at least one TV."
+    }
+  },
+  "services": {
+    "send": {
+      "name": "Send a TV message",
+      "description": "Shows a text message on the TVs that are on. Fails, saying why, if none of them got it.",
+      "fields": {
+        "message": {
+          "name": "Message",
+          "description": "The text to show."
+        },
+        "tvs": {
+          "name": "TVs",
+          "description": "Only these TVs. Leave empty for all TVs set up in TV Messages."
+        }
+      }
+    }
+  }
+}

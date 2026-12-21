@@ -1,0 +1,13 @@
+send:
+  fields:
+    message:
+      required: true
+      example: "Dinner is ready"
+      selector:
+        text:
+          multiline: true
+    tvs:
+      selector:
+        entity:
+          domain: media_player
+          multiple: true

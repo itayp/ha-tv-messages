@@ -1,0 +1,15 @@
+{
+  "domain": "tv_messages",
+  "name": "TV Messages",
+  "after_dependencies": ["webostv"],
+  "codeowners": ["@itayp"],
+  "config_flow": true,
+  "dependencies": ["frontend", "http", "webhook", "websocket_api"],
+  "documentation": "https://github.com/itayp/ha-tv-messages",
+  "integration_type": "service",
+  "iot_class": "calculated",
+  "issue_tracker": "https://github.com/itayp/ha-tv-messages/issues",
+  "requirements": [],
+  "single_config_entry": true,
+  "version": "0.1.0"
+}
